@@ -1,0 +1,11 @@
+[alias]
+xtask = "run --package xtask --"
+
+[build]
+# Keep Cargo build output inside the project folder.
+target-dir = "target"
+
+[env]
+# Keep linker temp files inside the project folder.
+TEMP = { value = "target/tmp", relative = true, force = true }
+TMP = { value = "target/tmp", relative = true, force = true }

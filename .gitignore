@@ -1,0 +1,40 @@
+# Rust build outputs
+/target/
+/xtask/target/
+/src-tauri/target/
+/src-tauri/gen/
+
+# Node / Tailwind tooling
+/node_modules/
+*.tsbuildinfo
+npm-debug.log*
+
+# Generated app outputs
+/dist/
+/build/
+/output/
+/.tmp/
+/temp/
+/cache/
+/logs/
+
+# Temporary files
+*.log
+*.tmp
+*.part
+.eslintcache
+
+# Secrets and signing keys
+.env
+.env.*
+!.env.example
+/keys/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vs/
+.vscode/
+.idea/
